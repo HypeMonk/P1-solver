@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-07T00:00:07.381Z",
-  "collectedAt": "2026-12-07T00:16:18.495Z",
+  "publishedAt": "2026-12-07T06:00:07.039Z",
+  "collectedAt": "2026-12-07T08:32:58.213Z",
   "days": [
     {
       "date": "2026-10-13",
@@ -449,7 +449,7 @@
       "complete": true,
       "available": true,
       "spend": "0.29266210000000004",
-      "publishedAt": "2026-12-07T00:00:07.381Z",
+      "publishedAt": "2026-12-07T06:00:07.039Z",
       "availableAt": "2026-12-02T12:00:07.154Z",
       "source": "https://stats.aipipe.org/usage.json"
     },
@@ -458,7 +458,7 @@
       "complete": true,
       "available": true,
       "spend": "0.04792600000000001",
-      "publishedAt": "2026-12-07T00:00:07.381Z",
+      "publishedAt": "2026-12-07T06:00:07.039Z",
       "availableAt": "2026-12-03T18:00:07.167Z",
       "source": "https://stats.aipipe.org/usage.json"
     },
@@ -467,7 +467,7 @@
       "complete": true,
       "available": true,
       "spend": "0.07720387000000001",
-      "publishedAt": "2026-12-07T00:00:07.381Z",
+      "publishedAt": "2026-12-07T06:00:07.039Z",
       "availableAt": "2026-12-04T06:00:07.105Z",
       "source": "https://stats.aipipe.org/usage.json"
     },
@@ -476,7 +476,7 @@
       "complete": true,
       "available": true,
       "spend": "0.0128953",
-      "publishedAt": "2026-12-07T00:00:07.381Z",
+      "publishedAt": "2026-12-07T06:00:07.039Z",
       "availableAt": "2026-12-05T00:00:07.363Z",
       "source": "https://stats.aipipe.org/usage.json"
     },
@@ -485,7 +485,7 @@
       "complete": true,
       "available": true,
       "spend": "0",
-      "publishedAt": "2026-12-07T00:00:07.381Z",
+      "publishedAt": "2026-12-07T06:00:07.039Z",
       "availableAt": "2026-12-06T00:00:07.067Z",
       "source": "https://stats.aipipe.org/usage.json"
     },
@@ -494,7 +494,7 @@
       "complete": true,
       "available": true,
       "spend": "0.010903000000000001",
-      "publishedAt": "2026-12-07T00:00:07.381Z",
+      "publishedAt": "2026-12-07T06:00:07.039Z",
       "availableAt": "2026-12-07T00:00:07.381Z",
       "source": "https://stats.aipipe.org/usage.json"
     },
@@ -503,7 +503,7 @@
       "complete": false,
       "available": true,
       "spend": "0",
-      "publishedAt": "2026-12-07T00:00:07.381Z",
+      "publishedAt": "2026-12-07T06:00:07.039Z",
       "availableAt": "2026-12-07T00:00:07.381Z",
       "source": "https://stats.aipipe.org/usage.json"
     }
