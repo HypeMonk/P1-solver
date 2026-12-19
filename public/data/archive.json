@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-18T18:00:07.433Z",
-  "collectedAt": "2026-12-18T18:56:46.675Z",
+  "publishedAt": "2026-12-19T00:00:07.078Z",
+  "collectedAt": "2026-12-19T02:13:32.961Z",
   "days": [
     {
       "date": "2026-10-13",
@@ -554,56 +554,65 @@
     },
     {
       "date": "2026-12-13",
-      "spend": "6.509463800000001",
       "complete": true,
       "available": true,
-      "publishedAt": "2026-12-18T18:00:07.433Z",
+      "spend": "6.509463800000001",
+      "publishedAt": "2026-12-19T00:00:07.078Z",
       "availableAt": "2026-12-14T06:00:07.174Z",
       "source": "https://stats.aipipe.org/usage.json"
     },
     {
       "date": "2026-12-14",
-      "spend": "5.965503900000001",
       "complete": true,
       "available": true,
-      "publishedAt": "2026-12-18T18:00:07.433Z",
+      "spend": "5.965503900000001",
+      "publishedAt": "2026-12-19T00:00:07.078Z",
       "availableAt": "2026-12-15T00:00:07.104Z",
       "source": "https://stats.aipipe.org/usage.json"
     },
     {
       "date": "2026-12-15",
-      "spend": "1.36180775",
       "complete": true,
       "available": true,
-      "publishedAt": "2026-12-18T18:00:07.433Z",
+      "spend": "1.36180775",
+      "publishedAt": "2026-12-19T00:00:07.078Z",
       "availableAt": "2026-12-16T00:00:07.211Z",
       "source": "https://stats.aipipe.org/usage.json"
     },
     {
       "date": "2026-12-16",
-      "spend": "35.11682605000001",
       "complete": true,
       "available": true,
-      "publishedAt": "2026-12-18T18:00:07.433Z",
+      "spend": "35.11682605000001",
+      "publishedAt": "2026-12-19T00:00:07.078Z",
       "availableAt": "2026-12-17T00:00:07.242Z",
       "source": "https://stats.aipipe.org/usage.json"
     },
     {
       "date": "2026-12-17",
-      "spend": "22.12688497999998",
       "complete": true,
       "available": true,
-      "publishedAt": "2026-12-18T18:00:07.433Z",
+      "spend": "22.12688497999998",
+      "publishedAt": "2026-12-19T00:00:07.078Z",
       "availableAt": "2026-12-18T00:00:07.096Z",
       "source": "https://stats.aipipe.org/usage.json"
     },
     {
       "date": "2026-12-18",
-      "spend": "1.5919286000000001",
+      "complete": true,
+      "available": true,
+      "spend": "13.007566149999985",
+      "publishedAt": "2026-12-19T00:00:07.078Z",
+      "availableAt": "2026-12-19T00:00:07.078Z",
+      "source": "https://stats.aipipe.org/usage.json"
+    },
+    {
+      "date": "2026-12-19",
       "complete": false,
       "available": true,
-      "publishedAt": "2026-12-18T18:00:07.433Z",
-      "availableAt": "2026-12-18T18:00:07.433Z",
+      "spend": "0",
+      "publishedAt": "2026-12-19T00:00:07.078Z",
+      "availableAt": "2026-12-19T00:00:07.078Z",
       "source": "https://stats.aipipe.org/usage.json"
     }
   ],
